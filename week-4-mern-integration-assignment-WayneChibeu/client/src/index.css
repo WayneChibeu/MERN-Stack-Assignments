@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*:focus {
+  outline: 2px solid theme('colors.indigo.500');
+  outline-offset: 2px;
+  border-radius: theme('borderRadius.md');
+}
+
+.input-field {
+  @apply w-full          /* Full width */
+         p-3             /* Padding all around */
+         border border-gray-300 /* Light gray border */
+         rounded-lg      /* Rounded corners */
+         focus:outline-none /* No default browser outline */
+         focus:ring-2    /* A ring when focused */
+         focus:ring-indigo-500 /* Indigo ring color */
+         focus:border-transparent /* Transparent border when focused */
+         transition duration-200 /* Smooth transition for focus effects */;
+}
+
+.btn-primary {
+  @apply bg-indigo-600   /* Solid indigo background */
+         text-white      /* White text */
+         font-semibold   /* Semi-bold text */
+         py-3 px-6       /* Vertical and horizontal padding */
+         rounded-lg      /* Rounded corners */
+         shadow-md       /* Medium shadow */
+         hover:bg-indigo-700 /* Darker indigo on hover */
+         focus:outline-none /* No default browser outline */
+         focus:ring-2    /* Ring when focused */
+         focus:ring-indigo-500 /* Indigo ring color */
+         focus:ring-offset-2 /* Offset the ring */
+         transition duration-300 /* Smooth transition for hover/focus effects */;
+}
+
+.btn-secondary {
+  @apply border border-indigo-600 /* Indigo border */
+         text-indigo-600 /* Indigo text */
+         font-semibold   /* Semi-bold text */
+         py-3 px-6       /* Padding */
+         rounded-lg      /* Rounded corners */
+         hover:bg-indigo-50 /* Light indigo background on hover */
+         focus:outline-none /* No default browser outline */
+         focus:ring-2    /* Ring when focused */
+         focus:ring-indigo-500 /* Indigo ring color */
+         focus:ring-offset-2 /* Offset the ring */
+         transition duration-300 /* Smooth transition */;
+}
+
+.img-responsive {
+  @apply max-w-full /* Ensures image doesn't overflow its container */
+         h-auto;   /* Maintains aspect ratio */
+}
+
+#root > div {
+  @apply max-w-7xl   /* Max width for large screens */
+         mx-auto     /* Center horizontally */
+         px-4 sm:px-6 lg:px-8 /* Responsive horizontal padding */
+         py-8;       /* Vertical padding */
+}
+    
